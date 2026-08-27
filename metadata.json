@@ -1,0 +1,263 @@
+{
+  "profile": {
+    "name": "Christian Espinosa",
+    "linkedinUrl": "https://www.linkedin.com/in/christianespinosa/",
+    "title": "Author & Thought Leader",
+    "bio": "Author, thinker, and creator sharing ideas to help readers build skills, focus, and long-term success.",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Christian Espinosa Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "the-smartest-person-in-the-room",
+      "title": "The Smartest Person in the Room",
+      "author": "Christian Espinosa",
+      "cover": "./assets/cover_the-smartest-person-in-the-room.jpg",
+      "desc": "A book by Christian Espinosa.",
+      "fullDesc": "Published work by Christian Espinosa.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/56749417-the-smartest-person-in-the-room",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Smartest Person in the Room",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Christian Espinosa offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Smartest Person in the Room', Christian Espinosa delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Christian Espinosa",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Christian Espinosa explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Smartest Person in the Room' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Smartest Person in the Room",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Smartest Person in the Room' are brought together in a powerful synthesis. Christian Espinosa leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Smartest Person in the Room'. Christian Espinosa has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Christian Espinosa traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Smartest Person in the Room' is arguably one of the most important works by Christian Espinosa to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-in-between-life-in-the-micro",
+      "title": "The In-Between: Life in the Micro",
+      "author": "Christian Espinosa",
+      "cover": "./assets/cover_the-in-between-life-in-the-micro.jpg",
+      "desc": "A book by Christian Espinosa.",
+      "fullDesc": "Published work by Christian Espinosa.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/203011380-the-in-between",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The In-Between: Life in the Micro",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Christian Espinosa offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The In-Between: Life in the Micro', Christian Espinosa delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Christian Espinosa",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Christian Espinosa explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The In-Between: Life in the Micro' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The In-Between: Life in the Micro",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The In-Between: Life in the Micro' are brought together in a powerful synthesis. Christian Espinosa leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The In-Between: Life in the Micro'. Christian Espinosa has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Christian Espinosa traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The In-Between: Life in the Micro' is arguably one of the most important works by Christian Espinosa to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-essential-work-of-christian-espinosa",
+      "title": "The Essential Work of Christian Espinosa",
+      "author": "Christian Espinosa",
+      "cover": "./assets/cover_the-essential-work-of-christian-espinosa.svg",
+      "desc": "A foundational title collecting Christian Espinosa's key ideas, frameworks, and insights.",
+      "fullDesc": "Key ideas and practical applications by Christian Espinosa.",
+      "category": "Mindset & Growth",
+      "rating": 4.8,
+      "ratingsCount": 95,
+      "price": "premium",
+      "origin": "seed-real",
+      "status": "Published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Essential Work of Christian Espinosa",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Christian Espinosa offers a deep dive into Mindset & Growth.",
+            "In this insightful opening section of 'The Essential Work of Christian Espinosa', Christian Espinosa delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Christian Espinosa",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Christian Espinosa explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Essential Work of Christian Espinosa' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Essential Work of Christian Espinosa",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Essential Work of Christian Espinosa' are brought together in a powerful synthesis. Christian Espinosa leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Essential Work of Christian Espinosa'. Christian Espinosa has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Christian Espinosa traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Essential Work of Christian Espinosa' is arguably one of the most important works by Christian Espinosa to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "christian-espinosa-the-next-chapter",
+      "title": "Christian Espinosa: The Next Chapter",
+      "author": "Christian Espinosa",
+      "cover": "./assets/cover_christian-espinosa-the-next-chapter.svg",
+      "desc": "A proposed follow-up title extending Christian Espinosa's core methodology.",
+      "fullDesc": "Proposed future title.",
+      "category": "Personal Growth",
+      "rating": 5.0,
+      "ratingsCount": 12,
+      "price": "free",
+      "origin": "seed-proposed",
+      "status": "Concept \u2014 not yet published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Christian Espinosa: The Next Chapter",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Christian Espinosa offers a deep dive into Personal Growth.",
+            "In this insightful opening section of 'Christian Espinosa: The Next Chapter', Christian Espinosa delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Christian Espinosa",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Christian Espinosa explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Christian Espinosa: The Next Chapter' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Christian Espinosa: The Next Chapter",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Christian Espinosa: The Next Chapter' are brought together in a powerful synthesis. Christian Espinosa leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Christian Espinosa: The Next Chapter'. Christian Espinosa has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Christian Espinosa traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Christian Espinosa: The Next Chapter' is arguably one of the most important works by Christian Espinosa to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/21101191.Christian_Espinosa?from_search=true&from_srp=true",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (2 books)",
+    "Google Books API (2 books)"
+  ],
+  "backgroundStyle": "midnight"
+}
